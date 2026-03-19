@@ -1,0 +1,20 @@
+[ {
+  "id" : "64bb9d4c-dbb2-42d5-a71f-2a52eac6aaed",
+  "name" : "Анна Смирнова",
+  "clientType" : "INDIVIDUAL",
+  "accounts" : [ ],
+  "totalBalance" : 0
+}, {
+  "id" : "acf3191a-be98-4e8c-8746-438c7df06ea7",
+  "name" : "ООО Бизнес",
+  "clientType" : "LEGAL",
+  "accounts" : [ {
+    "id" : "a7bbf544-be39-44b9-9374-c71cbea06f31",
+    "accountNumber" : "ea25RUB885D95E1",
+    "currency" : "RUB",
+    "balance" : 50000,
+    "clientId" : "acf3191a-be98-4e8c-8746-438c7df06ea7",
+    "bankId" : "ea2575f9-4b2a-4601-95d0-d2688be12955"
+  } ],
+  "totalBalance" : 50000
+} ]

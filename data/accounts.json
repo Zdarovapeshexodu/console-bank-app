@@ -1,0 +1,22 @@
+[ {
+  "id" : "07200fa3-70e7-44db-afb3-43c62f18f50a",
+  "accountNumber" : "4898RUBE6179E16",
+  "currency" : "RUB",
+  "balance" : 10000,
+  "clientId" : "3c098976-6d1e-4af8-8ca0-8b0b70b3dde8",
+  "bankId" : "4898d7c7-bd3b-4fa0-a362-c040196f4df3"
+}, {
+  "id" : "1fa722e8-c230-4f43-b2a1-00df8342d1de",
+  "accountNumber" : "4898RUB2DB15A8C",
+  "currency" : "RUB",
+  "balance" : 50000,
+  "clientId" : "fa093497-1a93-4a45-9321-b896020e21f2",
+  "bankId" : "4898d7c7-bd3b-4fa0-a362-c040196f4df3"
+}, {
+  "id" : "a7bbf544-be39-44b9-9374-c71cbea06f31",
+  "accountNumber" : "ea25RUB885D95E1",
+  "currency" : "RUB",
+  "balance" : 50000,
+  "clientId" : "acf3191a-be98-4e8c-8746-438c7df06ea7",
+  "bankId" : "ea2575f9-4b2a-4601-95d0-d2688be12955"
+} ]

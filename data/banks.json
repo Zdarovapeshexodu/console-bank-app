@@ -1,0 +1,17 @@
+[ {
+  "id" : "ea2575f9-4b2a-4601-95d0-d2688be12955",
+  "name" : "\"Сбербанк\"",
+  "commissionForForeignBanks" : 1.5,
+  "commissions" : {
+    "INDIVIDUAL" : 2.0,
+    "LEGAL" : 4.0
+  }
+}, {
+  "id" : "4898d7c7-bd3b-4fa0-a362-c040196f4df3",
+  "name" : "Тестовый Банк",
+  "commissionForForeignBanks" : 1.5,
+  "commissions" : {
+    "INDIVIDUAL" : 1.0,
+    "LEGAL" : 2.0
+  }
+} ]
